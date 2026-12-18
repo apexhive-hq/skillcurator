@@ -1,0 +1,60 @@
+{
+  "name": "skillcurator",
+  "mcpName": "io.github.apexhive-hq/skillcurator",
+  "version": "1.0.0",
+  "description": "Human-gated distillation, cold edge-case vault, and swarm governance for agentskills.io SKILL.md skills. Prevents context rot with a fail-closed inbox ledger, secret/path linter, and stdio MCP server.",
+  "license": "MIT",
+  "author": "ApexHive Labs <apexhive.hq@proton.me>",
+  "homepage": "https://github.com/apexhive-hq/skillcurator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/apexhive-hq/skillcurator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/apexhive-hq/skillcurator/issues"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": "./dist/src/index.js"
+  },
+  "bin": {
+    "skillcurator": "dist/src/cli.js",
+    "skillcurator-mcp": "dist/src/mcp-bin.js"
+  },
+  "files": [
+    "dist/src",
+    "examples",
+    "LICENSE",
+    "README.md",
+    "SECURITY.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "build:prod": "node scripts/build-prod.mjs",
+    "test": "tsc && node --test --test-reporter=spec dist/tests/*.test.js",
+    "test:e2e": "tsc && node scripts/e2e.mjs"
+  },
+  "keywords": [
+    "ai-agents",
+    "agentskills",
+    "skill-md",
+    "mcp",
+    "model-context-protocol",
+    "context-engineering",
+    "knowledge-management",
+    "cli",
+    "sqlite",
+    "mit-license"
+  ],
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "typescript": "^5.9.3"
+  }
+}

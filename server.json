@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.apexhive-hq/skillcurator",
+  "title": "skillcurator",
+  "description": "Human-gated SKILL.md inbox, secret/path linter, cold edge-case vault & swarm policy hub (MCP).",
+  "repository": {
+    "url": "https://github.com/apexhive-hq/skillcurator",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "skillcurator",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}
